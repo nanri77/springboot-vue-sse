@@ -1,0 +1,20 @@
+# Java / Gradle
+backend/build/
+backend/.gradle/
+*.class
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+
+# OMC tooling state (not part of the project)
+.omc/
